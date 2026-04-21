@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: lost-fyles
+    runtime: node
+    buildCommand: npm install && npm run build:hosted
+    startCommand: npm run start:hosted
+    envVars:
+      - key: SERVE_FRONTEND
+        value: "true"

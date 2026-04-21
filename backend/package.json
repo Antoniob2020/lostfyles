@@ -1,0 +1,23 @@
+{
+  "name": "lost-fyles-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "bin": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "package:win": "pkg src/server.js --targets node20-win-x64 --output ..\\dist\\LOST-FYLES.exe",
+    "dist:prepare": "node scripts/preparePortable.js",
+    "dist:win": "npm run package:win && npm run dist:prepare"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.3"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
